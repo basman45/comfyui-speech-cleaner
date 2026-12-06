@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-speaker-splitter"
+description = "Разделяет диалог двух собеседников на 2 отдельные синхронные аудиодорожки (на базе sherpa-onnx)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = ["sherpa-onnx", "numpy", "scipy"]
+
+[project.urls]
+Repository = "https://github.com"
+
+[tool.comfy]
+PublisherId = "basman45"
+DisplayName = "Speaker Splitter 1.0"
+Icon = ""
